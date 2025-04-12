@@ -129,11 +129,11 @@ main(int argc, char *argv[])
 	    display_name = argv[i];
 	    continue;
 	}
-	if (!strcmp("-help", argv[i])) {
+	if (!strcmp("-help", argv[i]) || !strcmp("--help", argv[i])) {
 	    usage(NULL, EXIT_SUCCESS);
 	}
-	if (!strcmp("-version", argv[i])) {
-            printf("%s\n", PACKAGE_STRING);
+	if (!strcmp("-version", argv[i]) || !strcmp("--version", argv[i])) {
+            puts(PACKAGE_STRING);
             exit(EXIT_SUCCESS);
 	}
 	if (!strcmp("-def", argv[i]) || !strcmp("-default", argv[i])) {
